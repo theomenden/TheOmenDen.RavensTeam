@@ -189,11 +189,11 @@ importers:
         specifier: 9.75.3
         version: 9.75.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons':
-        specifier: 2.0.347
-        version: 2.0.347(react@19.3.1)
+        specifier: 2.0.348
+        version: 2.0.348(react@19.3.1)
       '@tanstack/react-virtual':
-        specifier: 3.14.33
-        version: 3.14.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.14.34
+        version: 3.14.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -562,8 +562,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@fluentui/react-icons@2.0.347':
-    resolution: {integrity: sha512-cu5VrxrdT6ccwhUy2TKOMpIKt0Sm0PRcv7E2Ez9ko4RgiGhveP5CKyZFFhauYz6lpl/BmNlnJepnWETxTFRhHQ==}
+  '@fluentui/react-icons@2.0.348':
+    resolution: {integrity: sha512-mSjR0jEWXXf9yp3pqFQ45ArCF8LiQlufOW06orZ2mZ4WS3qg+P/+P6tfYeP2MCy/NPN6LAwVoHAqziycN35GRw==}
     peerDependencies:
       react: '>=16.8.0 <20.0.0'
 
@@ -1157,14 +1157,14 @@ packages:
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
-  '@tanstack/react-virtual@3.14.33':
-    resolution: {integrity: sha512-/sxUrq4ln58KHfUhYX038qCpGuAh0FQK3p8U1q5gXoXK9PZOFp8llTrm62NqAWM+IBlm36IBaVGs1cnpP0L4Ow==}
+  '@tanstack/react-virtual@3.14.34':
+    resolution: {integrity: sha512-RxK8QJ84ZEiJvsH0Mcxkd2QvTDKkUpVxzlYj3cLm9pzjnkdKx79467YytZcNzA7hns6mjMuSHKsoMweQ0SNusA==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@tanstack/virtual-core@3.19.18':
-    resolution: {integrity: sha512-eCo0yRicea950qwaMAfBczxudYqCh0JSoBsbB0/B/U0mJVd57L2unCsynRSTB5nuiBI6gXCT79YO3tnE7hsasQ==}
+  '@tanstack/virtual-core@3.20.0':
+    resolution: {integrity: sha512-rCoZM0eKlBOwhpZu9Ai/RRyGV4E8z4IrPRYB4wikodOAm70Ty322FEILocX/ZFC8x4AwUBbD7nC4DSDO0gZ93A==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -2484,7 +2484,7 @@ snapshots:
     dependencies:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -2504,7 +2504,7 @@ snapshots:
     dependencies:
       '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
@@ -2534,7 +2534,7 @@ snapshots:
     dependencies:
       '@fluentui/react-badge': 9.5.9(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -2553,7 +2553,7 @@ snapshots:
 
   '@fluentui/react-badge@9.5.9(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
@@ -2568,7 +2568,7 @@ snapshots:
     dependencies:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -2583,7 +2583,7 @@ snapshots:
   '@fluentui/react-button@9.11.4(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -2615,7 +2615,7 @@ snapshots:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -2637,7 +2637,7 @@ snapshots:
   '@fluentui/react-checkbox@9.6.7(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -2672,7 +2672,7 @@ snapshots:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
@@ -2774,7 +2774,7 @@ snapshots:
       '@fluentui/keyboard-keys': 9.0.10
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -2826,7 +2826,7 @@ snapshots:
 
   '@fluentui/react-field@9.5.7(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -2838,7 +2838,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@fluentui/react-icons@2.0.347(react@19.3.1)':
+  '@fluentui/react-icons@2.0.348(react@19.3.1)':
     dependencies:
       '@griffel/react': 1.7.8(react@19.3.1)
       react: 19.3.1
@@ -2858,7 +2858,7 @@ snapshots:
 
   '@fluentui/react-infobutton@9.0.1-beta.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
@@ -2876,7 +2876,7 @@ snapshots:
 
   '@fluentui/react-infolabel@9.4.29(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
@@ -2963,7 +2963,7 @@ snapshots:
       '@fluentui/keyboard-keys': 9.0.10
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -2985,7 +2985,7 @@ snapshots:
   '@fluentui/react-message-bar@9.7.10(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-link': 9.8.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
@@ -3023,7 +3023,7 @@ snapshots:
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-divider': 9.7.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-drawer': 9.13.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -3134,7 +3134,7 @@ snapshots:
 
   '@fluentui/react-provider@9.22.24(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -3164,7 +3164,7 @@ snapshots:
 
   '@fluentui/react-rating@9.4.9(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -3178,7 +3178,7 @@ snapshots:
 
   '@fluentui/react-search@9.4.10(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-input': 9.8.10(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -3193,7 +3193,7 @@ snapshots:
   '@fluentui/react-select@9.5.9(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
@@ -3242,7 +3242,7 @@ snapshots:
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
@@ -3270,7 +3270,7 @@ snapshots:
     dependencies:
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -3287,7 +3287,7 @@ snapshots:
   '@fluentui/react-switch@9.7.8(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -3307,7 +3307,7 @@ snapshots:
       '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-radio': 9.6.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -3359,7 +3359,7 @@ snapshots:
       '@fluentui/react-combobox': 9.17.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
@@ -3381,7 +3381,7 @@ snapshots:
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
       '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
@@ -3401,7 +3401,7 @@ snapshots:
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
@@ -3452,7 +3452,7 @@ snapshots:
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
       '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -3512,7 +3512,7 @@ snapshots:
       '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.347(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
       '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
       '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
@@ -3684,13 +3684,13 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@tanstack/react-virtual@3.14.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-virtual@3.14.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/virtual-core': 3.19.18
+      '@tanstack/virtual-core': 3.20.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/virtual-core@3.19.18': {}
+  '@tanstack/virtual-core@3.20.0': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
