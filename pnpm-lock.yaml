@@ -187,13 +187,13 @@ importers:
     dependencies:
       '@fluentui/react-components':
         specifier: 9.75.3
-        version: 9.75.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+        version: 9.75.3(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons':
         specifier: 2.0.348
         version: 2.0.348(react@19.3.1)
       '@tanstack/react-virtual':
-        specifier: 3.14.34
-        version: 3.14.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.15.0
+        version: 3.15.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -209,13 +209,13 @@ importers:
         version: 7.0.1(@testing-library/dom@10.4.2)(vitest@5.1.2)
       '@testing-library/react':
         specifier: 16.3.3
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/react':
-        specifier: 19.3.3
-        version: 19.3.3
+        specifier: 19.3.4
+        version: 19.3.4
       '@types/react-dom':
         specifier: 19.3.0
-        version: 19.3.0(@types/react@19.3.3)
+        version: 19.3.0(@types/react@19.3.4)
       '@types/twitch-ext':
         specifier: 1.24.9
         version: 1.24.9
@@ -250,8 +250,8 @@ importers:
         specifier: 7.0.2
         version: 7.0.2
       typescript-eslint:
-        specifier: 8.75.0
-        version: 8.75.0(eslint@10.17.0)(typescript@7.0.2)
+        specifier: 8.76.0
+        version: 8.76.0(eslint@10.17.0)(typescript@7.0.2)
       vite:
         specifier: 8.4.3
         version: 8.4.3(@types/node@26.6.12)
@@ -1157,14 +1157,14 @@ packages:
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
-  '@tanstack/react-virtual@3.14.34':
-    resolution: {integrity: sha512-RxK8QJ84ZEiJvsH0Mcxkd2QvTDKkUpVxzlYj3cLm9pzjnkdKx79467YytZcNzA7hns6mjMuSHKsoMweQ0SNusA==}
+  '@tanstack/react-virtual@3.15.0':
+    resolution: {integrity: sha512-qGApCW2pcrz50lU5V4UR8PdtS6mNCH9vZq0POW64WFRn2SL/3YmqQEWuuHs1ejSUmuppi45oksqnuoygekHf6w==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@tanstack/virtual-core@3.20.0':
-    resolution: {integrity: sha512-rCoZM0eKlBOwhpZu9Ai/RRyGV4E8z4IrPRYB4wikodOAm70Ty322FEILocX/ZFC8x4AwUBbD7nC4DSDO0gZ93A==}
+  '@tanstack/virtual-core@3.21.0':
+    resolution: {integrity: sha512-O0MrvjOIoDo3tyRhYiMlIb0h1eOlHvpf6olbS61ZsXUOJXNrujJ+1/1psQa53nDPubfohlpvZ3disn4KyR7Wjg==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -1218,8 +1218,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.3':
-    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/twitch-ext@1.24.9':
     resolution: {integrity: sha512-YUArlcgu3Hfln0odpkhZXtQIhKquR9usEjWmkpgz+uiUsAFmBDtA27uxLTaOWZHSfWcz8va2mQaNm1g+JRoh0w==}
@@ -1230,16 +1230,16 @@ packages:
   '@types/ws@8.18.2':
     resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
-  '@typescript-eslint/eslint-plugin@8.75.0':
-    resolution: {integrity: sha512-v5P+L8ewNJEfnuJ7wxiSeBGsMc+iExY2nqAk5Yc57VPWBtZTh6PpNvnUlZ+KqqeWGPKjOe6S+aHkZVePCzrA/Q==}
+  '@typescript-eslint/eslint-plugin@8.76.0':
+    resolution: {integrity: sha512-zZlTnZBaPtAuFcbFsFjUU5DcAj47rn4YH6I1gmIt9KqWYwsSjVDM6Sw/HlahpynfX/a2tTu3ybRCqUeuLMWS2g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
-      '@typescript-eslint/parser': ^8.75.0
+      '@typescript-eslint/parser': ^8.76.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/parser@8.75.0':
-    resolution: {integrity: sha512-mhMAw99nJSrdPR+UWSy7UDvBGpfMGE9hPujCEY1vmYKj4QHos5numYOkRn+5qRmHyKX5LVjBtHVNZZNU+rmHJQ==}
+  '@typescript-eslint/parser@8.76.0':
+    resolution: {integrity: sha512-3eGOjslPhz/9Z+UMVI7G/4zPc1PseTX6OufRtD9kdEOyTLNgisAAMFs/3AdMUHzigs+Cdnqz74CsOKJcSouk6g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -1251,8 +1251,8 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.0.0'
 
-  '@typescript-eslint/project-service@8.75.0':
-    resolution: {integrity: sha512-3D9zcinMobQCS9X/hdSJORXEgdzG57172peZak1I3bJiHQaZqBFyhDWdf+oUUcnOtytrL/vCZGUqGF40QsfEIQ==}
+  '@typescript-eslint/project-service@8.76.0':
+    resolution: {integrity: sha512-2gboj5OdZnSy8fa18oda9Tq1Ci12bkES1zKI1CGS3a2jHWaFQblglQdH6jbupOp7edEcEhrEG4Z03NaX4zEVpg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
@@ -1261,8 +1261,8 @@ packages:
     resolution: {integrity: sha512-YAi4VDKcIZp0O4tz/haYKhmIDZFEUPOreKbfdAN3SzUDMcPhJ8QI99xQXqX+HoUVq8cs85eRKnD+rne2UAnj2w==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@typescript-eslint/scope-manager@8.75.0':
-    resolution: {integrity: sha512-c3F79eSLeoPUA1fHaazW9yaGGWms685tI776J97YYaQhcf+k5FggeOeQdc8TAkXixsSOMSbwFkCzCG21Dc/xeg==}
+  '@typescript-eslint/scope-manager@8.76.0':
+    resolution: {integrity: sha512-KVbsme1Zf4klZYq/1gzE3J2jtE/k34FrFv/Fx7il62SkIaL+d+nMOKDK8fe4wuaDpcAFMWsV5lZQeCdpV6AKfA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/tsconfig-utils@8.56.1':
@@ -1271,14 +1271,14 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.0.0'
 
-  '@typescript-eslint/tsconfig-utils@8.75.0':
-    resolution: {integrity: sha512-e5qNxB9FM2WS11K68FG6wG8IOqu7chP+UF8a9iRE3qqUCn3xyJfTYtwV9UGkkjeYnIfRRhEKgAKLUuEJw/Wb5A==}
+  '@typescript-eslint/tsconfig-utils@8.76.0':
+    resolution: {integrity: sha512-YMfqFYyL+K7X+yE2n+NTgDbctdSfZUF4WkAb0KUFskdY59JSxLWfes7H891oRsDnUbG2RJR3IOy/krOlUsvr4A==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/type-utils@8.75.0':
-    resolution: {integrity: sha512-Btuk2h4MGSPwgwssHV7NNwhZMobMD6X37SMsIazKc83g4jDqocXsAlCaR0HZP/ro/pxsleEqpIUujWu7qZRnyQ==}
+  '@typescript-eslint/type-utils@8.76.0':
+    resolution: {integrity: sha512-Jg1Ssxg6AwIv9oHJ3KjH2UPM00SwCg457s2cVxRcdsuE6Mh1ufdpRgnjOlpKNaitfUHIcPreu1UVD2ZhVZLiEg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -1288,8 +1288,8 @@ packages:
     resolution: {integrity: sha512-dbMkdIUkIkchgGDIv7KLUpa0Mda4IYjo4IAMJUZ+3xNoUXxMsk9YtKpTHSChRS85o+H9ftm51gsK1dZReY9CVw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@typescript-eslint/types@8.75.0':
-    resolution: {integrity: sha512-bDZr54iF5Mv8+sgb4bMmR/mnEDW2MC8Ge0ZtCTWyHNOtNgYWrV4QzJsw6/pTXmpduX6TSKKExuX/ylh4rFIePg==}
+  '@typescript-eslint/types@8.76.0':
+    resolution: {integrity: sha512-24hyaXm6fNuSu0vsfyRuhVRqh0EVlKEu0cSswcC2+j/1TwZgEkiP7ubE+u9D4NRO0HyUpdC/I6K+BrFfG4VU+g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/typescript-estree@8.56.1':
@@ -1298,14 +1298,17 @@ packages:
     peerDependencies:
       typescript: '>=4.8.4 <6.0.0'
 
-  '@typescript-eslint/typescript-estree@8.75.0':
-    resolution: {integrity: sha512-/YV664D7yeU8cQDrEFZTBJQYJVHcCBS1KF5SvpxBdrLlSxC1Y/UYFZ63sg5EvsKa4ttmyVtWJ6esDn0oiShwiw==}
+  '@typescript-eslint/typescript-estree@8.76.0':
+    resolution: {integrity: sha512-EMNEt7arO9LBf2STCerEOuEmw8MPdIt3LDBAbvPM3w4vSrJomCto6p2kZ4QGUvPH8dEV86FyHLeZ5hEJ3Yoj7g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
+      tsrs: '>=7.1.0-beta.tsrs2'
       typescript: '>=4.8.4 <6.1.0'
     peerDependenciesMeta:
       '@typescript/native':
+        optional: true
+      tsrs:
         optional: true
 
   '@typescript-eslint/utils@8.56.1':
@@ -1315,8 +1318,8 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.0.0'
 
-  '@typescript-eslint/utils@8.75.0':
-    resolution: {integrity: sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ==}
+  '@typescript-eslint/utils@8.76.0':
+    resolution: {integrity: sha512-jFiCteg98LbMXBmGG9/5LKd2o9YrM030MzvxST6mWAIZcVCAIqIqWq9R3OhUiglBWujn4DVwJid5dG3Afckq6g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -1326,8 +1329,8 @@ packages:
     resolution: {integrity: sha512-KiROIzYdEV85YygXw6BI/Dx4fnBlFQu6Mq4QE4MOH9fFnhohw6wX/OAvDY2/C+ut0I3RSPKenvZJIVYqJNkhEw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@typescript-eslint/visitor-keys@8.75.0':
-    resolution: {integrity: sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==}
+  '@typescript-eslint/visitor-keys@8.76.0':
+    resolution: {integrity: sha512-6UpwGN+GRJHab+ultfBzfKzUMZL4yaRAWvcpZt/l8ZavFItPL25s+c+NmhkodlvngWmvVcrWMG6/g+aRClQmjg==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
@@ -2139,8 +2142,8 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  typescript-eslint@8.75.0:
-    resolution: {integrity: sha512-78XFXqlBBqxVTIeaGGx4bRah1MR7c+QOofHwMYbb7stqu81k1ZN05e9/jF6LocJO79iYbh8omJieVyybXbYmzQ==}
+  typescript-eslint@8.76.0:
+    resolution: {integrity: sha512-PWauS8t9tmFysH7JwtWPnRc7Pw2B+b8v6YvqCJJFu4q6Sl5j42yIU3eCopRdEuH+H6O19G9esYBn0A1Xlcbq0g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -2473,148 +2476,148 @@ snapshots:
     dependencies:
       '@swc/helpers': 0.5.24
 
-  '@fluentui/react-accordion@9.12.6(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-accordion@9.12.6(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-alert@9.0.2-beta.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-alert@9.0.2-beta.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
-    transitivePeerDependencies:
-      - react-dom
-      - scheduler
-
-  '@fluentui/react-aria@9.17.17(@types/react@19.3.3)(react@19.3.1)':
-    dependencies:
-      '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@swc/helpers': 0.5.24
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 19.3.3
-
-  '@fluentui/react-avatar@9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
-    dependencies:
-      '@fluentui/react-badge': 9.5.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@griffel/react': 1.7.8(react@19.3.1)
-      '@swc/helpers': 0.5.24
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-badge@9.5.9(@types/react@19.3.3)(react@19.3.1)':
-    dependencies:
-      '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@griffel/react': 1.7.8(react@19.3.1)
-      '@swc/helpers': 0.5.24
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 19.3.3
-
-  '@fluentui/react-breadcrumb@9.4.9(@types/react@19.3.3)(react@19.3.1)':
-    dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@griffel/react': 1.7.8(react@19.3.1)
-      '@swc/helpers': 0.5.24
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 19.3.3
-
-  '@fluentui/react-button@9.11.4(@types/react@19.3.3)(react@19.3.1)':
-    dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@griffel/react': 1.7.8(react@19.3.1)
-      '@swc/helpers': 0.5.24
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 19.3.3
-
-  '@fluentui/react-card@9.7.5(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-aria@9.17.17(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-text': 9.6.22(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@swc/helpers': 0.5.24
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  '@fluentui/react-avatar@9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+    dependencies:
+      '@fluentui/react-badge': 9.5.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-popover': 9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
+    transitivePeerDependencies:
+      - react-dom
+      - scheduler
 
-  '@fluentui/react-carousel@9.9.17(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-badge@9.5.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@griffel/react': 1.7.8(react@19.3.1)
+      '@swc/helpers': 0.5.24
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  '@fluentui/react-breadcrumb@9.4.9(@types/react@19.3.4)(react@19.3.1)':
+    dependencies:
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-theme': 9.2.3
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@griffel/react': 1.7.8(react@19.3.1)
+      '@swc/helpers': 0.5.24
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  '@fluentui/react-button@9.11.4(@types/react@19.3.4)(react@19.3.1)':
+    dependencies:
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-theme': 9.2.3
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@griffel/react': 1.7.8(react@19.3.1)
+      '@swc/helpers': 0.5.24
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  '@fluentui/react-card@9.7.5(@types/react@19.3.4)(react@19.3.1)':
+    dependencies:
+      '@fluentui/keyboard-keys': 9.0.10
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-text': 9.6.22(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-theme': 9.2.3
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@griffel/react': 1.7.8(react@19.3.1)
+      '@swc/helpers': 0.5.24
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 19.3.4
+
+  '@fluentui/react-carousel@9.9.17(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+    dependencies:
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-icons': 2.0.348(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-theme': 9.2.3
+      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       embla-carousel: 8.6.0
@@ -2622,214 +2625,214 @@ snapshots:
       embla-carousel-fade: 8.6.0(embla-carousel@8.6.0)
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-checkbox@9.6.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-checkbox@9.6.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-color-picker@9.3.4(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-color-picker@9.3.4(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-combobox@9.17.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-combobox@9.17.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-components@9.75.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-components@9.75.3(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-accordion': 9.12.6(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-alert': 9.0.2-beta.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-badge': 9.5.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-breadcrumb': 9.4.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-card': 9.7.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-carousel': 9.9.17(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-color-picker': 9.3.4(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-combobox': 9.17.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-dialog': 9.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-divider': 9.7.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-drawer': 9.13.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-image': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-infobutton': 9.0.1-beta.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-infolabel': 9.4.29(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-input': 9.8.10(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-link': 9.8.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-list': 9.7.1(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-menu': 9.25.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-message-bar': 9.7.10(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-nav': 9.4.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-overflow': 9.9.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-persona': 9.7.13(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-progress': 9.5.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-provider': 9.22.24(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-radio': 9.6.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-rating': 9.4.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-search': 9.4.10(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-select': 9.5.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-skeleton': 9.7.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-slider': 9.6.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-spinbutton': 9.6.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-spinner': 9.8.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-swatch-picker': 9.6.4(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-switch': 9.7.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-table': 9.20.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-tabs': 9.12.7(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tag-picker': 9.11.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-tags': 9.9.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-teaching-popover': 9.7.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-text': 9.6.22(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-textarea': 9.7.9(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-accordion': 9.12.6(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-alert': 9.0.2-beta.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-badge': 9.5.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-breadcrumb': 9.4.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-card': 9.7.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-carousel': 9.9.17(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-color-picker': 9.3.4(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-combobox': 9.17.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-dialog': 9.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-divider': 9.7.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-drawer': 9.13.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-image': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-infobutton': 9.0.1-beta.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-infolabel': 9.4.29(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-input': 9.8.10(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-link': 9.8.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-list': 9.7.1(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-menu': 9.25.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-message-bar': 9.7.10(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-nav': 9.4.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-overflow': 9.9.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-persona': 9.7.13(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-popover': 9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-progress': 9.5.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-provider': 9.22.24(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-radio': 9.6.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-rating': 9.4.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-search': 9.4.10(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-select': 9.5.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-skeleton': 9.7.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-slider': 9.6.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-spinbutton': 9.6.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-spinner': 9.8.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-swatch-picker': 9.6.4(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-switch': 9.7.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-table': 9.20.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-tabs': 9.12.7(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tag-picker': 9.11.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-tags': 9.9.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-teaching-popover': 9.7.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-text': 9.6.22(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-textarea': 9.7.9(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-toast': 9.8.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-toolbar': 9.8.8(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-tree': 9.17.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-virtualizer': 9.0.0-alpha.116(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-toast': 9.8.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-toolbar': 9.8.8(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-tree': 9.17.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-virtualizer': 9.0.0-alpha.116(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-context-selector@9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-context-selector@9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       scheduler: 0.28.0
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-dialog@9.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-dialog@9.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-divider@9.7.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-divider@9.7.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-drawer@9.13.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-drawer@9.13.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-dialog': 9.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-dialog': 9.18.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-field@9.5.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-field@9.5.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   '@fluentui/react-icons@2.0.348(react@19.3.1)':
     dependencies:
@@ -2837,712 +2840,712 @@ snapshots:
       react: 19.3.1
       tslib: 2.9.1
 
-  '@fluentui/react-image@9.4.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-image@9.4.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-infobutton@9.0.1-beta.1(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-infobutton@9.0.1-beta.1(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-popover': 9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-infolabel@9.4.29(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-infolabel@9.4.29(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-popover': 9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-input@9.8.10(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-input@9.8.10(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-jsx-runtime@9.4.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-jsx-runtime@9.4.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-label@9.4.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-label@9.4.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-link@9.8.7(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-link@9.8.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-list@9.7.1(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-list@9.7.1(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-menu@9.25.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-menu@9.25.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-message-bar@9.7.10(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-message-bar@9.7.10(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-link': 9.8.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-link': 9.8.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-motion-components-preview@0.15.11(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-motion-components-preview@0.15.11(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-motion@9.16.6(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-motion@9.16.6(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-nav@9.4.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-nav@9.4.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-divider': 9.7.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-drawer': 9.13.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-divider': 9.7.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-drawer': 9.13.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-tooltip': 9.10.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-overflow@9.9.6(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-overflow@9.9.6(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/priority-overflow': 9.4.4
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-persona@9.7.13(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-persona@9.7.13(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-badge': 9.5.9(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-badge': 9.5.9(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-popover@9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-popover@9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-portal@9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@fluentui/react-portal@9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-positioning@9.23.5(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-positioning@9.23.5(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@floating-ui/devtools': 0.2.3(@floating-ui/dom@1.8.0)
       '@floating-ui/dom': 1.8.0
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-progress@9.5.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-progress@9.5.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-provider@9.22.24(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-provider@9.22.24(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/core': 1.21.4
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-radio@9.6.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-radio@9.6.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-rating@9.4.9(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-rating@9.4.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-search@9.4.10(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-search@9.4.10(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-input': 9.8.10(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-input': 9.8.10(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-select@9.5.9(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-select@9.5.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-shared-contexts@9.26.5(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-shared-contexts@9.26.5(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/react-theme': 9.2.3
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-skeleton@9.7.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-skeleton@9.7.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-slider@9.6.9(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-slider@9.6.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-spinbutton@9.6.9(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-spinbutton@9.6.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-spinner@9.8.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-spinner@9.8.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-swatch-picker@9.6.4(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-swatch-picker@9.6.4(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-switch@9.7.8(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-switch@9.7.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-label': 9.4.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-label': 9.4.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-table@9.20.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-table@9.20.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-radio': 9.6.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-radio': 9.6.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-tabs@9.12.7(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-tabs@9.12.7(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-tabster@9.26.20(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-tabster@9.26.20(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       keyborg: 3.498.0
       react: 19.3.1
       tabster: 8.9.0
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-tag-picker@9.11.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-tag-picker@9.11.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-combobox': 9.17.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-combobox': 9.17.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tags': 9.9.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tags': 9.9.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-tags@9.9.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-tags@9.9.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-teaching-popover@9.7.10(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-teaching-popover@9.7.10(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-popover': 9.14.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-popover': 9.14.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       use-sync-external-store: 1.7.0(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
       - scheduler
 
-  '@fluentui/react-text@9.6.22(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-text@9.6.22(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-textarea@9.7.9(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-textarea@9.7.9(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
-      '@fluentui/react-field': 9.5.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-field': 9.5.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   '@fluentui/react-theme@9.2.3':
     dependencies:
       '@fluentui/tokens': 1.0.0-alpha.25
       '@swc/helpers': 0.5.24
 
-  '@fluentui/react-toast@9.8.6(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@fluentui/react-toast@9.8.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-aria': 9.17.17(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-aria': 9.17.17(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
 
-  '@fluentui/react-toolbar@9.8.8(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-toolbar@9.8.8(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-divider': 9.7.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-divider': 9.7.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-tooltip@9.10.9(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@fluentui/react-tooltip@9.10.9(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-portal': 9.8.18(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-portal': 9.8.18(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fluentui/react-positioning': 9.23.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - react-dom
 
-  '@fluentui/react-tree@9.17.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
+  '@fluentui/react-tree@9.17.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
-      '@fluentui/react-button': 9.11.4(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.3)(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-avatar': 9.11.11(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(scheduler@0.28.0)
+      '@fluentui/react-button': 9.11.4(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-checkbox': 9.6.7(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-context-selector': 9.2.22(@types/react@19.3.4)(react@19.3.1)(scheduler@0.28.0)
       '@fluentui/react-icons': 2.0.348(react@19.3.1)
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion': 9.16.6(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-radio': 9.6.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion': 9.16.6(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-motion-components-preview': 0.15.11(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-radio': 9.6.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-tabster': 9.26.20(@types/react@19.3.4)(react@19.3.1)
       '@fluentui/react-theme': 9.2.3
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - scheduler
 
-  '@fluentui/react-utilities@9.27.1(@types/react@19.3.3)(react@19.3.1)':
+  '@fluentui/react-utilities@9.27.1(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@fluentui/keyboard-keys': 9.0.10
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@fluentui/react-virtualizer@9.0.0-alpha.116(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@fluentui/react-virtualizer@9.0.0-alpha.116(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.3)(react@19.3.1)
-      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.3)(react@19.3.1)
+      '@fluentui/react-jsx-runtime': 9.4.8(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-shared-contexts': 9.26.5(@types/react@19.3.4)(react@19.3.1)
+      '@fluentui/react-utilities': 9.27.1(@types/react@19.3.4)(react@19.3.1)
       '@griffel/react': 1.7.8(react@19.3.1)
       '@swc/helpers': 0.5.24
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
   '@fluentui/tokens@1.0.0-alpha.25':
     dependencies:
@@ -3677,13 +3680,13 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@tanstack/react-virtual@3.14.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-virtual@3.15.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/virtual-core': 3.20.0
+      '@tanstack/virtual-core': 3.21.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/virtual-core@3.20.0': {}
+  '@tanstack/virtual-core@3.21.0': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
@@ -3708,15 +3711,15 @@ snapshots:
     optionalDependencies:
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@20.14.5)(vite@8.4.3(@types/node@26.6.12))
 
-  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.19
       '@testing-library/dom': 10.4.2
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.3
-      '@types/react-dom': 19.3.0(@types/react@19.3.3)
+      '@types/react': 19.3.4
+      '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
   '@types/aria-query@5.0.4': {}
 
@@ -3735,11 +3738,11 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.3)':
+  '@types/react-dom@19.3.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 19.3.3
+      '@types/react': 19.3.4
 
-  '@types/react@19.3.3':
+  '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.4
 
@@ -3751,14 +3754,14 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
 
-  '@typescript-eslint/eslint-plugin@8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@7.0.2))(eslint@10.17.0)(typescript@7.0.2)':
+  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@7.0.2))(eslint@10.17.0)(typescript@7.0.2)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
-      '@typescript-eslint/scope-manager': 8.75.0
-      '@typescript-eslint/type-utils': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
-      '@typescript-eslint/utils': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
-      '@typescript-eslint/visitor-keys': 8.75.0
+      '@typescript-eslint/parser': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/scope-manager': 8.76.0
+      '@typescript-eslint/type-utils': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/utils': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/visitor-keys': 8.76.0
       eslint: 10.17.0
       ignore: 7.0.17
       natural-compare: 1.4.0
@@ -3767,19 +3770,21 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+      - tsrs
 
-  '@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@7.0.2)':
+  '@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@7.0.2)':
     dependencies:
-      '@typescript-eslint/scope-manager': 8.75.0
-      '@typescript-eslint/types': 8.75.0
-      '@typescript-eslint/typescript-estree': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/visitor-keys': 8.75.0
+      '@typescript-eslint/scope-manager': 8.76.0
+      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/typescript-estree': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/visitor-keys': 8.76.0
       debug: 4.4.3
       eslint: 10.17.0
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+      - tsrs
 
   '@typescript-eslint/project-service@8.56.1(typescript@7.0.2)':
     dependencies:
@@ -3790,10 +3795,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/project-service@8.75.0(typescript@7.0.2)':
+  '@typescript-eslint/project-service@8.76.0(typescript@7.0.2)':
     dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/types': 8.75.0
+      '@typescript-eslint/tsconfig-utils': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/types': 8.76.0
       debug: 4.4.3
       typescript: 7.0.2
     transitivePeerDependencies:
@@ -3804,24 +3809,24 @@ snapshots:
       '@typescript-eslint/types': 8.56.1
       '@typescript-eslint/visitor-keys': 8.56.1
 
-  '@typescript-eslint/scope-manager@8.75.0':
+  '@typescript-eslint/scope-manager@8.76.0':
     dependencies:
-      '@typescript-eslint/types': 8.75.0
-      '@typescript-eslint/visitor-keys': 8.75.0
+      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/visitor-keys': 8.76.0
 
   '@typescript-eslint/tsconfig-utils@8.56.1(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
 
-  '@typescript-eslint/tsconfig-utils@8.75.0(typescript@7.0.2)':
+  '@typescript-eslint/tsconfig-utils@8.76.0(typescript@7.0.2)':
     dependencies:
       typescript: 7.0.2
 
-  '@typescript-eslint/type-utils@8.75.0(eslint@10.17.0)(typescript@7.0.2)':
+  '@typescript-eslint/type-utils@8.76.0(eslint@10.17.0)(typescript@7.0.2)':
     dependencies:
-      '@typescript-eslint/types': 8.75.0
-      '@typescript-eslint/typescript-estree': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/utils': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/typescript-estree': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/utils': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
       debug: 4.4.3
       eslint: 10.17.0
       ts-api-utils: 2.5.0(typescript@7.0.2)
@@ -3829,10 +3834,11 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+      - tsrs
 
   '@typescript-eslint/types@8.56.1': {}
 
-  '@typescript-eslint/types@8.75.0': {}
+  '@typescript-eslint/types@8.76.0': {}
 
   '@typescript-eslint/typescript-estree@8.56.1(typescript@7.0.2)':
     dependencies:
@@ -3849,12 +3855,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/typescript-estree@8.75.0(typescript@7.0.2)':
+  '@typescript-eslint/typescript-estree@8.76.0(typescript@7.0.2)':
     dependencies:
-      '@typescript-eslint/project-service': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/tsconfig-utils': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/types': 8.75.0
-      '@typescript-eslint/visitor-keys': 8.75.0
+      '@typescript-eslint/project-service': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/tsconfig-utils': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/visitor-keys': 8.76.0
       debug: 4.4.3
       minimatch: 11.0.13
       semver: 7.8.6
@@ -3875,26 +3881,27 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.75.0(eslint@10.17.0)(typescript@7.0.2)':
+  '@typescript-eslint/utils@8.76.0(eslint@10.17.0)(typescript@7.0.2)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0)
-      '@typescript-eslint/scope-manager': 8.75.0
-      '@typescript-eslint/types': 8.75.0
-      '@typescript-eslint/typescript-estree': 8.75.0(typescript@7.0.2)
+      '@typescript-eslint/scope-manager': 8.76.0
+      '@typescript-eslint/types': 8.76.0
+      '@typescript-eslint/typescript-estree': 8.76.0(typescript@7.0.2)
       eslint: 10.17.0
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+      - tsrs
 
   '@typescript-eslint/visitor-keys@8.56.1':
     dependencies:
       '@typescript-eslint/types': 8.56.1
       eslint-visitor-keys: 5.0.1
 
-  '@typescript-eslint/visitor-keys@8.75.0':
+  '@typescript-eslint/visitor-keys@8.76.0':
     dependencies:
-      '@typescript-eslint/types': 8.75.0
+      '@typescript-eslint/types': 8.76.0
       eslint-visitor-keys: 5.0.1
 
   '@typescript/typescript-aix-ppc64@7.0.2':
@@ -4562,17 +4569,18 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  typescript-eslint@8.75.0(eslint@10.17.0)(typescript@7.0.2):
+  typescript-eslint@8.76.0(eslint@10.17.0)(typescript@7.0.2):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0)(typescript@7.0.2))(eslint@10.17.0)(typescript@7.0.2)
-      '@typescript-eslint/parser': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
-      '@typescript-eslint/typescript-estree': 8.75.0(typescript@7.0.2)
-      '@typescript-eslint/utils': 8.75.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@7.0.2))(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/parser': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
+      '@typescript-eslint/typescript-estree': 8.76.0(typescript@7.0.2)
+      '@typescript-eslint/utils': 8.76.0(eslint@10.17.0)(typescript@7.0.2)
       eslint: 10.17.0
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
+      - tsrs
 
   typescript@7.0.2:
     optionalDependencies:
