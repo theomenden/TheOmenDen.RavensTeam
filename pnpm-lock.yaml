@@ -192,8 +192,8 @@ importers:
         specifier: 2.0.348
         version: 2.0.348(react@19.3.1)
       '@tanstack/react-virtual':
-        specifier: 3.15.7
-        version: 3.15.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.15.8
+        version: 3.15.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -1157,14 +1157,14 @@ packages:
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
 
-  '@tanstack/react-virtual@3.15.7':
-    resolution: {integrity: sha512-d3+QdklZVIhdq4jWveW15ggk9BcV0KMH5zgUuMT2grOf8UuZv0Mt+F5jIISPCIQZGE6xHY7dTCOOo7DERiNZEA==}
+  '@tanstack/react-virtual@3.15.8':
+    resolution: {integrity: sha512-stAj+hOBtrJMT2h/HG34u2GxPLvf3Sii+650ENbmy4ZTyTUATUe+0OvJR7cvqrhv2pJvvQx5uq8hHGs6xSSPBw==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@tanstack/virtual-core@3.22.5':
-    resolution: {integrity: sha512-S29PH98XNywoUuA0nTIu17KFoxWEfz6LqerMTIoSW8UPzWlgZcIixgUd1EgaOpVXOrL3epcOSX75TplSlMal+w==}
+  '@tanstack/virtual-core@3.22.6':
+    resolution: {integrity: sha512-2LpdiJA/K+134a8f6LOPFBOt6huk0/3gCVG0X3FuWSFAbqO1nfEHy4B7oqPf7Xa+sk3PMnFYSx+PwzQoFvuLvg==}
 
   '@testing-library/dom@10.4.2':
     resolution: {integrity: sha512-yzr2S9HyAIdhz2/6qHgbs665Q7PKVcDF05vsOlHPxG1mo36gKVesdYVeDLnXgfjJ03CrKRk08knc6+E/9m8v2Q==}
@@ -3699,13 +3699,13 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@tanstack/react-virtual@3.15.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@tanstack/react-virtual@3.15.8(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@tanstack/virtual-core': 3.22.5
+      '@tanstack/virtual-core': 3.22.6
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/virtual-core@3.22.5': {}
+  '@tanstack/virtual-core@3.22.6': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
